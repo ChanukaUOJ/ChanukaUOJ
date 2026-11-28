@@ -20,6 +20,8 @@
 </a>
 </p>
 
+https://streak-stats.demolab.com?user=ChanukaUOJ&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D
+
 ### ☕ Support:
 <p align="left">
   <a href="https://www.buymeacoffee.com/chanukaranathunga">
